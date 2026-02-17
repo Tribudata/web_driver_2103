@@ -1,0 +1,20 @@
+Python
+
+pycache/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+.env
+
+Carpetas generadas por el bot (NO SUBIR)
+
+temp_downloads/
+Documentos_Organizados/
+progreso_descargas.json
+
+Logs y sistemas
+
+*.log
+.DS_Store
